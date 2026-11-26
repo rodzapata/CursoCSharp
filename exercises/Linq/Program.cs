@@ -69,5 +69,21 @@ foreach (var game in gameDistint)
     Console.WriteLine(game);
 }
 
-Console.ReadLine();
 
+List<Game> games1 = [
+        new() {Title="Generator Rex", Genre=GameGenre.Action, Price=25 },
+        new() {Title="Psicosis", Genre=GameGenre.Horror, Price=35 }, 
+];
+
+
+var GameAction =games1
+    .Where(g => g.Genre == GameGenre.Action)
+    .ToList();
+
+Console.WriteLine("consultamos GameAction");
+foreach (var item in GameAction)
+{
+    Console.WriteLine($"titulo {item.Title} con el genero {item.Genre }") ;
+}
+
+Console.ReadLine();
